@@ -1,0 +1,76 @@
+body{
+
+background: #F7F8F8;  
+background: -webkit-linear-gradient(to right, #ACBB78, #F7F8F8);  
+background: linear-gradient(to right, #ACBB78, #F7F8F8); ]
+
+  
+}
+
+.container{
+    padding-top:150px;
+}
+#display{
+    width:690px;
+    margin-left:400px;
+    margin-right:20%;
+    font-size:24px;
+    text-align:left;
+    padding:15px;
+    margin-bottom:1px;
+    background: #ADA996;  
+background: -webkit-linear-gradient(to right, #EAEAEA, #DBDBDB, #F2F2F2, #ADA996);  
+background: linear-gradient(to right, #EAEAEA, #DBDBDB, #F2F2F2, #ADA996); 
+
+}
+.buttons{
+
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap:1px;
+    align-items:center;
+    justify-content:center;
+    margin-left:400px;
+    margin-right:400px;
+
+}
+.buttons button{
+    padding:20px;
+   font-size:20.5px;
+    border:none;
+    cursor:pointer;
+    
+}
+button:hover{
+    opacity:0.9;
+    transform:scale(1.03);
+}
+.number{
+    background: #B5B9FF;  
+background: -webkit-linear-gradient(to right, #2B2C49, #B5B9FF);  
+background: linear-gradient(to right, #2B2C49, #B5B9FF); 
+
+    color:white;
+}
+.operator{
+    background: #373B44;  
+background: -webkit-linear-gradient(to right, #4286f4, #373B44);  
+background: linear-gradient(to right, #4286f4, #373B44); 
+
+    color:white;
+    
+}
+.equalbtn{
+    background: #ffd89b;  
+background: -webkit-linear-gradient(to right, #19547b, #ffd89b);  
+background: linear-gradient(to right, #19547b, #ffd89b); 
+    color:white;
+        
+}
+.clear{
+    background: #c31432;  
+background: -webkit-linear-gradient(to right, #240b36, #c31432);  
+background: linear-gradient(to right, #240b36, #c31432); 
+  color:white;
+    
+}
